@@ -1,0 +1,6 @@
+{
+  "name": "LUMIÈRE BEAUTY STUDIO",
+  "description": "Luxury salon and beauty studio offering bespoke hair styling, coloring, bridal makeup, facials, and nail care. Demo project by DEEP WEB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
